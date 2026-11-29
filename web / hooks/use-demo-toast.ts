@@ -1,0 +1,1 @@
+"use client";import {useCallback,useState} from "react";export function useDemoToast(){const[message,setMessage]=useState("");const notify=useCallback((value:string)=>{setMessage(value);window.setTimeout(()=>setMessage(""),2500)},[]);return{message,notify,clear:()=>setMessage("")}}

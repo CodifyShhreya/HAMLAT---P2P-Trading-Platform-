@@ -1,0 +1,1 @@
+import {demoListings} from "@/lib/demo-data";import type {Listing} from "@/types/marketplace";/** Demo adapter only. Replace with authenticated API calls when a backend exists. */export const marketplaceService={async getListings():Promise<Listing[]>{return Promise.resolve(demoListings)}};

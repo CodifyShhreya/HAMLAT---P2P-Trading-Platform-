@@ -1,0 +1,1 @@
+export type NetworkFamily="EVM"|"Solana";export type NetworkStatus="Connected"|"Read-only demo"|"Unavailable";export type NetworkConfig={name:string;symbol:string;family:NetworkFamily;color:string;state:NetworkStatus;latency:string};

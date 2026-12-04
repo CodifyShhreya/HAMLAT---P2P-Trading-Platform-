@@ -1,0 +1,1 @@
+export type ListingSide="Buy"|"Sell";export type ListingStatus="Active"|"Paused"|"Closed";export type Listing={id:string;asset:string;network:string;side:ListingSide;price:string;available:string;limit:string;seller:string;status:ListingStatus};

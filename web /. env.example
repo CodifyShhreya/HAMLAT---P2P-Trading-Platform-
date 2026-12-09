@@ -1,0 +1,3 @@
+NEXT_PUBLIC_APP_NAME=HAMLAT
+NEXT_PUBLIC_DEMO_MODE=true
+# Future server-only variables: API_BASE_URL=, DATABASE_URL=
